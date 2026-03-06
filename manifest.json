@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Remove Shorts",
+  "version": "1.0",
+  "description": "Removes YouTube Shorts sections from the homepage.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["removeShorts.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
